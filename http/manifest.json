@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "AIP Protocol Redirector",
+  "version": "1.1",
+  "description": "Intercepts http://aip/ links from any page and rewrites them.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

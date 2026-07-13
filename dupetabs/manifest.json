@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Edge Duplicate Tab Preventer",
+  "version": "1.0",
+  "description": "Prevents opening duplicate tabs by focusing the existing tab instead.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
