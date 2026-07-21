@@ -1,3 +1,4 @@
+; file: C:\_o\__\link-aip\aip-hi.au3
 #NoTrayIcon
 
 Local $sReceivedData = ""
@@ -9,3 +10,4 @@ EndIf
 
 MsgBox(64, "AIP Action: Hi", "Hello! The protocol transmitted this data package:" & @CRLF & @CRLF & $sReceivedData)
 ; aip://hi/there
+; file: C:\_o\__\link-aip\aip-hi.au3

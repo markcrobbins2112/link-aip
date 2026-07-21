@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIP Protocol Test</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+            padding: 30px;
+            border: 1px solid #222222;
+            background-color: #0a0a0a;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.8);
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background-color: #00ffaa;
+            color: #000000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+        a:hover {
+            background-color: #00cc88;
+            box-shadow: 0 0 15px rgba(0, 255, 170, 0.4);
+        }
+        a:focus {
+            outline: 2px solid #ffffff;
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Custom Protocol Isolation Test</h2>
+        <p>Testing custom URI schema handler passing straight to Windows Shell.</p>
+        
+        <!-- This is the raw protocol call completely independent of Markdown parsers -->
+        <a href="aip://hi">Execute aip://hi</a>
+    </div>
+
+</body>
+</html>
+
